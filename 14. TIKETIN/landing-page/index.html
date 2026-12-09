@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123B72">
+  <meta name="description" content="TIKETIN: temukan konser, workshop, festival, dan pengalaman baru. Pratinjau landing page aplikasi pemesanan tiket online.">
+  <title>TIKETIN — Momen seru dimulai di sini</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke konten</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="TIKETIN beranda"><span class="brand-icon" aria-hidden="true">t</span>TIKETIN<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="Navigasi utama">
+        <a href="#jelajah">Jelajah acara</a><a href="#cara-kerja">Cara pesan</a><a href="#faq">Bantuan</a>
+        <a class="button button-small" href="#organizer">Untuk penyelenggara</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> SATU TIKET, BANYAK CERITA</p>
+          <h1>Momen seru<br>dimulai <span>di sini.</span></h1>
+          <p class="hero-description">Dari konser favorit sampai workshop impian. Temukan pengalaman berikutnya dan jadikan setiap momen berarti bersama TIKETIN.</p>
+          <div class="hero-actions"><a class="button button-amber" href="#jelajah">Temukan acaramu</a><a class="text-link" href="#cara-kerja"><span class="play-icon" aria-hidden="true">▷</span> Kenali TIKETIN</a></div>
+          <div class="hero-perks"><span>✓ Pilihan acara beragam</span><span>✓ Konsep e-ticket praktis</span></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi tiket festival musik, contoh acara">
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+          <div class="floating-label label-top"><span aria-hidden="true">♫</span> Pengalaman baru menantimu</div>
+          <div class="feature-ticket">
+            <div class="ticket-poster"><span class="poster-caption">TIKETIN PRESENTS · CONTOH ACARA</span><div class="sun-disc"></div><div class="stage-lines"></div><span class="poster-main">SOUND<br>OF THE<br><i>CITY.</i></span><span class="poster-bottom">MUSIC · PEOPLE · GOOD TIMES</span></div>
+            <div class="ticket-stub"><div><span class="small-label">YOUR NEXT EXPERIENCE</span><strong>Sound of the City</strong><span>23 Jan 2027 · Surabaya</span></div><span class="ticket-symbol" aria-hidden="true">♫</span></div>
+          </div>
+          <div class="floating-label label-bottom"><span class="check-bubble" aria-hidden="true">✓</span><div><strong>Lebih sedikit ribet.</strong><span>Lebih banyak momen seru.</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="search-section container" aria-labelledby="search-title">
+      <h2 id="search-title" class="sr-only">Cari acara</h2>
+      <form id="search-form" class="search-box">
+        <div class="search-field"><span class="field-icon" aria-hidden="true">⌕</span><label for="query">Mau seru-seruan apa?<input id="query" type="search" placeholder="Cari nama acara atau kata kunci" autocomplete="off"></label></div>
+        <div class="search-field location-field"><span class="field-icon" aria-hidden="true">◎</span><label for="city">Lokasi<select id="city"><option value="">Semua kota</option><option>Surabaya</option><option>Jakarta</option><option>Bandung</option><option>Yogyakarta</option><option>Online</option></select></label></div>
+        <button class="button" type="submit">Cari acara</button>
+      </form>
+    </section>
+    <section class="container explore section-space" id="jelajah" aria-labelledby="explore-title">
+      <div class="section-heading"><div><p class="eyebrow blue">TEMUKAN YANG KAMU SUKA</p><h2 id="explore-title">Ada acara untuk setiap cerita.</h2></div><p>Keluar dari rutinitas, masuk ke pengalaman baru.</p></div>
+      <div class="categories" role="group" aria-label="Filter kategori acara">
+        <button type="button" class="category active" data-category="" aria-pressed="true"><span aria-hidden="true">✦</span> Semua acara</button>
+        <button type="button" class="category" data-category="Konser" aria-pressed="false"><span aria-hidden="true">♫</span> Konser</button>
+        <button type="button" class="category" data-category="Seminar & Workshop" aria-pressed="false"><span aria-hidden="true">◈</span> Seminar & Workshop</button>
+        <button type="button" class="category" data-category="Festival & Pameran" aria-pressed="false"><span aria-hidden="true">☼</span> Festival & Pameran</button>
+        <button type="button" class="category" data-category="Pendidikan" aria-pressed="false"><span aria-hidden="true">▤</span> Pendidikan</button>
+        <button type="button" class="category" data-category="Komunitas" aria-pressed="false"><span aria-hidden="true">♧</span> Komunitas</button>
+      </div>
+      <div class="event-toolbar"><div class="event-tabs" role="group" aria-label="Urutan acara"><button type="button" class="active" data-sort="popular" aria-pressed="true">Pilihan populer</button><button type="button" data-sort="newest" aria-pressed="false">Acara terbaru</button></div><span id="result-count" role="status" aria-live="polite"></span></div>
+      <p class="demo-note">Koleksi contoh untuk pratinjau. Acara, harga, dan kuota bukan penawaran tiket nyata.</p>
+      <div class="event-grid" id="event-grid"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>Belum ketemu acara yang cocok.</h3><p>Coba kata kunci lain atau jelajahi semua kota dan kategori.</p><button type="button" class="button" id="reset-search">Reset pencarian</button></div>
+      <noscript><p>Aktifkan JavaScript untuk menampilkan koleksi contoh, mencari acara, dan melihat detail tiket.</p></noscript>
+    </section>
+    <section class="how-section section-space" id="cara-kerja">
+      <div class="container"><div class="center-heading"><p class="eyebrow blue">DARI RENCANA JADI CERITA</p><h2>Tiket di tangan, tinggal berangkat.</h2><p>Kenali alur pemesanan yang direncanakan untuk TIKETIN.</p></div>
+      <div class="steps"><article><span class="step-icon" aria-hidden="true">⌕</span><h3>Temukan acaramu</h3><p>Jelajahi kategori, pilih kota, dan temukan acara yang paling kamu tunggu.</p></article><article><span class="step-icon" aria-hidden="true">▧</span><h3>Pilih tiket & bayar</h3><p>Pilih kategori dan jumlah tiket, lalu selesaikan pembayaran sebelum batas waktunya.</p></article><article><span class="step-icon" aria-hidden="true">⌗</span><h3>Simpan e-ticket, nikmati!</h3><p>Setelah pembayaran terverifikasi, e-ticket dengan QR Code siap untuk check-in.</p></article></div></div>
+    </section>
+    <section class="container section-space" id="organizer"><div class="organizer-banner"><div class="organizer-copy"><p class="eyebrow">PANGGUNG UNTUK IDE BESARMU</p><h2>Kamu buat acaranya.<br>TIKETIN bantu kelolanya.</h2><p>Konsep pengelolaan acara, kategori tiket, peserta, hingga laporan penjualan dalam satu platform.</p><a class="button button-amber" href="#organizer-info">Kenali fitur penyelenggara</a></div><div class="organizer-visual" aria-hidden="true"><span class="mini-ticket">LET’S MAKE<br><strong>IT HAPPEN.</strong><span>IDE BESAR · MOMEN BERKESAN</span></span><span class="organizer-star">✳</span></div></div>
+      <div class="organizer-info" id="organizer-info"><div><h3>Dirancang untuk penyelenggara</h3><p>Fitur berikut merupakan rencana produk dalam PRD.</p></div><ul><li>Pengelolaan acara, harga, dan kuota tiket</li><li>E-ticket dan validasi QR saat check-in</li><li>Rekap peserta, kehadiran, dan penjualan</li></ul></div>
+    </section>
+    <section class="container faq-section section-space" id="faq"><div><p class="eyebrow blue">SEBELUM MULAI</p><h2>Masih penasaran?</h2><p>Beberapa hal yang perlu kamu tahu tentang TIKETIN.</p></div><div class="faq-list">
+      <details open><summary>Apakah saya sudah bisa membeli tiket di sini?</summary><p>Halaman ini adalah pratinjau landing page. Kamu bisa mencari acara contoh, membuka detail, dan menghitung estimasi harga. Pemesanan dan pembayaran belum tersedia.</p></details>
+      <details><summary>Bagaimana cara mendapatkan e-ticket?</summary><p>Pada aplikasi yang direncanakan, e-ticket diterbitkan setelah pembayaran terverifikasi. Tiket dapat dilihat di akun pelanggan dan diunduh sebagai PDF, lengkap dengan QR Code.</p></details>
+      <details><summary>Berapa lama batas waktu pembayaran?</summary><p>PRD menetapkan batas awal 15 menit setelah booking dibuat. Batas ini dapat dikonfigurasi. Booking kedaluwarsa akan dibatalkan dan stok tiket dikembalikan.</p></details>
+      <details><summary>Apakah satu tiket bisa digunakan berkali-kali?</summary><p>Tidak. Dalam rancangan TIKETIN, satu tiket berlaku untuk satu peserta dan satu kali check-in. Petugas memvalidasi QR Code untuk memastikan tiket belum digunakan.</p></details>
+    </div></section>
+  </main>
+  <footer><div class="container footer-main"><div><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">t</span>TIKETIN<span class="brand-dot">.</span></a><p>Temukan acara. Pesan pengalaman. Buat cerita.</p></div><nav aria-label="Navigasi footer"><a href="#jelajah">Jelajah acara</a><a href="#organizer">Penyelenggara</a><a href="#faq">Bantuan</a><a href="PRD_Aplikasi_TIKETIN_CodeIgniter4.pdf">Dokumen PRD</a></nav></div><div class="container footer-bottom"><span>© 2026 TIKETIN · Proyek PBKK</span><span>Landing page demo · Bukan layanan transaksi aktif</span></div></footer>
+  <dialog id="event-dialog" aria-labelledby="detail-title"><div class="dialog-heading"><span class="eyebrow blue">DETAIL ACARA CONTOH</span><button type="button" id="close-dialog" aria-label="Tutup detail acara">×</button></div><div id="event-detail"></div></dialog>
+</body>
+</html>
