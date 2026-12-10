@@ -3,4 +3,5 @@
 /writable/**
 !/writable/**/
 !/writable/**/.gitkeep
+/writable/store-test-*/
 /tests/__pycache__/
