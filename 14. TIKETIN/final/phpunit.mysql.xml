@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/codeigniter4/framework/system/Test/bootstrap.php" colors="true" failOnWarning="true" failOnRisky="true" cacheDirectory="build/.phpunit.cache">
+    <testsuites><testsuite name="TIKETIN MySQL"><file>tests/TiketinTest.php</file></testsuite></testsuites>
+    <php>
+        <server name="app.baseURL" value="http://example.com/"/>
+        <const name="HOMEPATH" value="./"/>
+        <const name="CONFIGPATH" value="./app/Config/"/>
+        <const name="PUBLICPATH" value="./public/"/>
+        <env name="database.tests.DBDriver" value="MySQLi"/>
+        <env name="database.tests.hostname" value="127.0.0.1"/>
+        <env name="database.tests.port" value="3306"/>
+        <env name="database.tests.database" value="tiketin_tests"/>
+        <env name="database.tests.username" value="root"/>
+        <env name="database.tests.password" value=""/>
+        <env name="database.tests.DBPrefix" value="test_"/>
+    </php>
+</phpunit>

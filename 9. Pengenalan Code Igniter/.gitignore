@@ -1,0 +1,6 @@
+/vendor/
+/.env
+/writable/**
+!/writable/**/
+!/writable/**/.gitkeep
+/tests/__pycache__/

@@ -5,7 +5,7 @@ Proyek aplikasi pemesanan tiket online berdasarkan [PRD TIKETIN](PRD_Aplikasi_TI
 | Pengumpulan | Folder | Status |
 | --- | --- | --- |
 | Landing page | [landing-page](landing-page/README.md) | Frontend demo sudah dapat dijalankan |
-| Aplikasi final | [final](final/README.md) | Folder disiapkan; aplikasi belum diimplementasikan |
+| Aplikasi final | [final](final/README.md) | Aplikasi CI4 dengan database; lihat cakupan dan instalasi |
 
 ## Struktur
 
@@ -19,7 +19,12 @@ Proyek aplikasi pemesanan tiket online berdasarkan [PRD TIKETIN](PRD_Aplikasi_TI
 │   ├── index.html
 │   └── assets/
 └── final/
-    └── README.md
+    ├── README.md
+    ├── app/
+    ├── public/
+    ├── docs/
+    ├── tests/
+    └── composer.json
 ```
 
 ## Menjalankan landing page
@@ -36,6 +41,6 @@ Buka **http://127.0.0.1:8080**. Hentikan server dengan `Ctrl+C`. Penjelasan fitu
 ## Pengumpulan terpisah
 
 - **Tugas landing page:** salin atau arsipkan seluruh folder `landing-page/`. Semua aset dan salinan PRD tersedia di dalamnya; tidak ada ketergantungan ke folder induk atau `final/`.
-- **Tugas aplikasi final:** gunakan folder `final/` untuk implementasi CodeIgniter 4 dan dokumentasi akhirnya. Folder ini saat ini hanya berisi penjelasan status, sehingga belum merupakan aplikasi yang siap dikumpulkan.
+- **Tugas aplikasi final:** gunakan folder `final/` untuk implementasi CodeIgniter 4 dan dokumentasi akhirnya. Aplikasi sudah menggunakan backend CI4, database, booking, pembayaran manual, e-ticket, check-in, dan laporan. Ikuti [panduan instalasi final](final/docs/SETUP.md) dan periksa [cakupan PRD](final/docs/PRD_STATUS.md).
 
 PRD asli tetap disimpan di direktori ini sebagai acuan bersama. Salinannya di landing page disertakan agar tautan dokumen tetap berjalan saat dikumpulkan terpisah.

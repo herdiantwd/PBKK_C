@@ -6,9 +6,11 @@
 
 [1. Pengenalan .NET dan C#: Sistem Data Mahasiswa](/1.%20SistemDataMahasiswa)
 
-[8. ETS](/ETS)
+[8. ETS](/ETS) 
+
+[9. Pengenalan Code Igniter](9.%20Pengenalan%20Code%20Igniter)
 
 [14. TIKETIN](14.%20TIKETIN/README.md)
 
 - [Landing Page](14.%20TIKETIN/landing-page/README.md)
-- [Aplikasi Final — belum diimplementasikan](14.%20TIKETIN/final/README.md)
+- [Aplikasi Final ](14.%20TIKETIN/final/README.md)
