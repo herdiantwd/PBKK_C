@@ -1,0 +1,13 @@
+/vendor/
+/.env
+/writable/*
+!/writable/cache/
+!/writable/logs/
+!/writable/session/
+!/writable/uploads/
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+!/writable/*/.gitkeep
+/tests/__pycache__/

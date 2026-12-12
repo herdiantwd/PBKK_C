@@ -30,37 +30,40 @@ Logika seperti batas jumlah pembelian, ongkir Rp15.000, dan gratis ongkir mulai 
 
 ## 2. Direktori Tugas
 
-Lokasi tugas dari root repositori: **`9. Pengenalan Code Igniter/`**.
+Lokasi tugas dari root repositori: **`9. Pengenalan Code Igniter/`**. Kode aplikasi ditempatkan dalam **`aplikasi/`**, sedangkan README dan screenshot dokumentasi berada di luar folder aplikasi. Path kode seperti `app/`, `public/`, dan `writable/` pada penjelasan berikut relatif terhadap folder `aplikasi/`.
 
 ```text
 9. Pengenalan Code Igniter/
-├── README.md
-├── composer.json
-├── composer.lock
-├── .env.example
-├── spark
-├── app/
-│   ├── Config/                 # Routing, database, sesi, dan filter
-│   ├── Controllers/Store.php
-│   ├── Models/                 # ProductModel dan OrderModel
-│   ├── Libraries/Cart.php
-│   ├── Helpers/store_helper.php
-│   ├── Database/
-│   │   ├── Migrations/          # Skema database
-│   │   └── Seeds/ProductSeeder.php
-│   └── Views/store/            # Layout dan halaman toko
-├── public/
-│   ├── index.php
-│   ├── .htaccess
-│   └── assets/                 # CSS dan ilustrasi SVG lokal
-├── scripts/
-│   ├── dev.cmd
-│   ├── dev.ps1
-│   └── screenshots.mjs
-├── tests/smoke.py
-├── screenshots/
-├── writable/                   # Database, sesi, cache, dan log lokal
-└── vendor/                     # Dibuat Composer, tidak masuk Git
+├── README.md                   # Dokumentasi tugas
+├── screenshots/                # Gambar untuk dokumentasi
+└── aplikasi/                   # Seluruh kode dan kebutuhan aplikasi
+    ├── .env.example
+    ├── .gitignore
+    ├── composer.json
+    ├── composer.lock
+    ├── LICENSE
+    ├── spark
+    ├── app/
+    │   ├── Config/             # Routing, database, sesi, dan filter
+    │   ├── Controllers/Store.php
+    │   ├── Models/             # ProductModel dan OrderModel
+    │   ├── Libraries/Cart.php
+    │   ├── Helpers/store_helper.php
+    │   ├── Database/
+    │   │   ├── Migrations/     # Skema database
+    │   │   └── Seeds/ProductSeeder.php
+    │   └── Views/store/        # Layout dan halaman toko
+    ├── public/
+    │   ├── index.php
+    │   ├── .htaccess
+    │   └── assets/             # CSS dan ilustrasi SVG lokal
+    ├── scripts/
+    │   ├── dev.cmd
+    │   ├── dev.ps1
+    │   └── screenshots.mjs
+    ├── tests/smoke.py
+    ├── writable/               # Database, sesi, cache, dan log lokal
+    └── vendor/                 # Dibuat Composer, tidak masuk Git
 ```
 
 | Berkas / Folder | Kegunaan |
@@ -80,14 +83,14 @@ Lokasi tugas dari root repositori: **`9. Pengenalan Code Igniter/`**.
 - PHP **8.2+**, Composer 2, dan browser modern.
 - Ekstensi PHP **intl**, **mbstring**, dan **sqlite3**. OpenSSL/cURL dan ZIP membantu pengunduhan dependency Composer.
 - Folder `writable/` harus dapat ditulis oleh proses PHP.
-- Python 3 diperlukan hanya untuk tes; Node.js 22+ dan Chrome hanya untuk mengambil ulang screenshot.
+- Python 3 diperlukan hanya untuk tes; Node.js 22+ dan Chrome hanya untuk mengambil ulang screenshot. Jalankan `node scripts/screenshots.mjs` dari folder `aplikasi/` ketika server aktif; gambar disimpan ke `../screenshots/`.
 
 ### Instalasi dan Menjalankan Aplikasi
 
 Unduh atau clone repositori, lalu buka terminal pada direktori root repositori. Pastikan PHP dan Composer tersedia di PATH serta ekstensi yang dibutuhkan sudah aktif.
 
 ```powershell
-cd "9. Pengenalan Code Igniter"
+cd "9. Pengenalan Code Igniter/aplikasi"
 composer install
 Copy-Item .env.example .env
 php spark migrate
@@ -103,7 +106,7 @@ Buka **http://127.0.0.1:8089**. Hentikan server dengan `Ctrl+C`. Untuk menjalank
 
 ### Alternatif untuk Windows / XAMPP
 
-Tersedia helper untuk pengguna Windows. Setelah PHP dan Composer terpasang, jalankan perintah berikut dari folder tugas:
+Tersedia helper untuk pengguna Windows. Setelah PHP dan Composer terpasang, jalankan perintah berikut dari folder `9. Pengenalan Code Igniter/aplikasi/`:
 
 ```powershell
 .\scripts\dev.cmd install
@@ -125,13 +128,13 @@ Alur checkout: form mengirim `POST /checkout` → filter memeriksa CSRF → cont
 
 #### Contoh 1: Menampilkan Detail Produk dengan MVC
 
-Saat pengunjung membuka **`/produk/2`**, route pada [app/Config/Routes.php](app/Config/Routes.php) meneruskan angka `2` sebagai argumen `$id` ke `Store::detail()`:
+Saat pengunjung membuka **`/produk/2`**, route pada [app/Config/Routes.php](aplikasi/app/Config/Routes.php) meneruskan angka `2` sebagai argumen `$id` ke `Store::detail()`:
 
 ```php
 $routes->get('produk/(:num)', 'Store::detail/$1');
 ```
 
-Controller pada [app/Controllers/Store.php](app/Controllers/Store.php) meminta data melalui model, menangani produk yang tidak ditemukan, lalu meneruskan hasilnya ke view:
+Controller pada [app/Controllers/Store.php](aplikasi/app/Controllers/Store.php) meminta data melalui model, menangani produk yang tidak ditemukan, lalu meneruskan hasilnya ke view:
 
 ```php
 public function detail(int $id)
@@ -159,7 +162,7 @@ Hasilnya, pengunjung melihat detail **Lampu Meja Arc** dari database. Model meng
 
 #### Contoh 2: Mencari dan Mengurutkan Produk
 
-Untuk URL **`/?q=K68&urut=termurah`**, controller membaca parameter melalui `$this->request->getGet()` lalu meneruskannya ke `ProductModel::catalog()`. Berikut potongan query pada [app/Models/ProductModel.php](app/Models/ProductModel.php):
+Untuk URL **`/?q=K68&urut=termurah`**, controller membaca parameter melalui `$this->request->getGet()` lalu meneruskannya ke `ProductModel::catalog()`. Berikut potongan query pada [app/Models/ProductModel.php](aplikasi/app/Models/ProductModel.php):
 
 ```php
 if ($keyword !== '') {
@@ -174,7 +177,7 @@ Query Builder CodeIgniter membentuk pencarian nama **atau** deskripsi yang menga
 
 #### Contoh 3: Menyimpan Keranjang melalui Session
 
-Pada [app/Libraries/Cart.php](app/Libraries/Cart.php), data keranjang dibaca dan disimpan menggunakan layanan sesi CodeIgniter. Berikut dua baris yang dipakai pada method `set()`:
+Pada [app/Libraries/Cart.php](aplikasi/app/Libraries/Cart.php), data keranjang dibaca dan disimpan menggunakan layanan sesi CodeIgniter. Berikut dua baris yang dipakai pada method `set()`:
 
 ```php
 $cart = $this->quantities();
@@ -196,9 +199,9 @@ if (!$this->validateData($this->request->getPost(), $rules)) {
 }
 ```
 
-Form POST menyertakan `csrf_field()`, dan filter `csrf` pada [app/Config/Filters.php](app/Config/Filters.php) memeriksa tokennya sebelum controller dijalankan. Token checkout tambahan dipakai aplikasi untuk mencegah form pesanan yang sama diproses ulang.
+Form POST menyertakan `csrf_field()`, dan filter `csrf` pada [app/Config/Filters.php](aplikasi/app/Config/Filters.php) memeriksa tokennya sebelum controller dijalankan. Token checkout tambahan dipakai aplikasi untuk mencegah form pesanan yang sama diproses ulang.
 
-Setelah input lolos, [app/Models/OrderModel.php](app/Models/OrderModel.php) memakai `transBegin()`, `transCommit()`, dan `transRollback()` dari koneksi database CodeIgniter. Proses ini mencakup pemeriksaan stok, pengurangan stok, serta penyimpanan tabel `orders` dan `order_items`. Misalnya, ketika stok notebook berubah menjadi habis sebelum checkout, seluruh perubahan dibatalkan sehingga stok lampu yang diproses lebih dahulu tidak ikut berkurang dan pesanan tidak tersimpan sebagian.
+Setelah input lolos, [app/Models/OrderModel.php](aplikasi/app/Models/OrderModel.php) memakai `transBegin()`, `transCommit()`, dan `transRollback()` dari koneksi database CodeIgniter. Proses ini mencakup pemeriksaan stok, pengurangan stok, serta penyimpanan tabel `orders` dan `order_items`. Misalnya, ketika stok notebook berubah menjadi habis sebelum checkout, seluruh perubahan dibatalkan sehingga stok lampu yang diproses lebih dahulu tidak ikut berkurang dan pesanan tidak tersimpan sebagian.
 
 #### Struktur Database dan Daftar Route
 

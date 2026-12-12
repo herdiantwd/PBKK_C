@@ -10,6 +10,8 @@
 
 [9. Pengenalan Code Igniter](9.%20Pengenalan%20Code%20Igniter)
 
+[10. Model pada CI: Login dan Registrasi ShopEase](10.%20Model%20pada%20CI/README.md)
+
 [14. TIKETIN](14.%20TIKETIN/README.md)
 
 - [Landing Page](14.%20TIKETIN/landing-page/README.md)

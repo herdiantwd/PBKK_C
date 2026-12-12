@@ -1,0 +1,4 @@
+<?= $this->extend('layout') ?>
+<?= $this->section('content') ?>
+<div class="container account-page"><a class="back-link" href="<?= site_url('akun') ?>">Kembali ke akun</a><section class="account-card workspace-card"><p class="eyebrow">AKSES SESUAI PERAN</p><h1><?= esc($title) ?><span>.</span></h1><p>Halo, <?= esc($user['name']) ?>. Kamu memiliki akses ke halaman ini.</p><div class="role-note"><strong><?= $user['role'] === 'admin' ? 'Peran administrator' : 'Peran operator' ?></strong><p>Halaman ini menunjukkan pembatasan akses akun. Pengelolaan katalog, pesanan, pembayaran, dan pengiriman belum tersedia pada tahap ini.</p></div><form method="post" action="<?= site_url('logout') ?>"><?= csrf_field() ?><button class="btn btn-outline-dark" type="submit">Keluar dari akun</button></form></section></div>
+<?= $this->endSection() ?>
