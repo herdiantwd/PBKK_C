@@ -14,6 +14,8 @@
 
 [11. Model pada CI: Login dan Registrasi ShopEase](11.%20Model%20pada%20CI/README.md)
 
+[12. CRUD CI: Data Karyawan ShopEase](12.%20CRUD%20CI/README.md)
+
 [14. TIKETIN](14.%20TIKETIN/README.md)
 
 - [Landing Page](14.%20TIKETIN/landing-page/README.md)

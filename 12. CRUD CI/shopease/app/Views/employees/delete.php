@@ -1,0 +1,4 @@
+<?= $this->extend('employees/shell') ?>
+<?= $this->section('employeeContent') ?>
+<div class="employee-heading"><div><p class="eyebrow">KONFIRMASI PENGHAPUSAN</p><h1>Hapus data karyawan<span>?</span></h1><p>Periksa kembali data yang akan dihapus.</p></div></div><section class="account-card delete-confirmation"><span class="delete-symbol" aria-hidden="true">!</span><h2><?= esc($employee['name']) ?></h2><p class="delete-identity"><?= esc($employee['employee_code']) ?> · <?= esc($employee['email']) ?></p><p>Data karyawan ini akan dihapus secara permanen dari daftar. Akun login pengguna tidak ikut dihapus.</p><form method="post" action="<?= site_url('admin/karyawan/' . $employee['id'] . '/hapus') ?>"><?= csrf_field() ?><button type="submit" class="btn btn-danger">Ya, hapus karyawan</button><a href="<?= site_url('admin/karyawan') ?>" class="btn btn-outline-dark">Batal</a></form></section>
+<?= $this->endSection() ?>
