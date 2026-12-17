@@ -16,6 +16,8 @@
 
 [12. CRUD CI: Data Karyawan ShopEase](12.%20CRUD%20CI/README.md)
 
+[13. Pengenalan Laravel: Halo Bro](13.%20Pengenalan%20Laravel/README.md)
+
 [14. TIKETIN](14.%20TIKETIN/README.md)
 
 - [Landing Page](14.%20TIKETIN/landing-page/README.md)
