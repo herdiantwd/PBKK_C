@@ -8,6 +8,8 @@
 
 [2. Kalkulator Desktop C# Windows Forms](2.%20Kalkulator/README.md)
 
+[3. WPF Student Management](3.%20WPF%20Student%20Management/README.md)
+
 [8. ETS](/ETS) 
 
 [9. Pengenalan Code Igniter](9.%20Pengenalan%20Code%20Igniter)
