@@ -6,6 +6,8 @@
 
 [1. Pengenalan .NET dan C#: Sistem Data Mahasiswa](/1.%20SistemDataMahasiswa)
 
+[2. Kalkulator Desktop C# Windows Forms](2.%20Kalkulator/README.md)
+
 [8. ETS](/ETS) 
 
 [9. Pengenalan Code Igniter](9.%20Pengenalan%20Code%20Igniter)
