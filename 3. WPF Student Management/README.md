@@ -137,7 +137,7 @@ Screenshot perlu diambil setelah aplikasi dijalankan pada desktop Windows. Simpa
 
 ### Dashboard dan Data Awal
 
-![alt text](image.png)
+![alt text](screenshots/image.png)
 
 ### Form Input Mahasiswa
 
